@@ -1,0 +1,99 @@
+Netmettle License
+Version 1.0, December 2026
+
+Copyright (c) 2026 Shome Choudhury. All rights reserved.
+
+In short: the app is free to download and use. The source code is here to
+read, not to download, copy or reuse, unless the author agrees first in
+writing. This summary is only a guide. The terms below are the license.
+
+
+1. Meanings
+
+   "Author" means the copyright holder named above.
+
+   "App" means the ready-built Netmettle application, and the disk image it
+   comes in, as published by the Author.
+
+   "Source" means everything else in this repository, in whole or in part,
+   including the source code, scripts, documentation, designs and artwork.
+
+   "You" means any person or organization using the App or viewing the Source.
+
+2. Using the App
+
+   The Author gives You permission, free of charge, to download, install and
+   run the App on any number of devices, for any lawful purpose, including at
+   work and in teaching. You may make backup copies for Yourself, and You may
+   publish screenshots, recordings and results You make with the App.
+
+   Without the Author's prior written permission, You may not:
+
+   a. sell, rent or redistribute the App, or offer it for download elsewhere.
+      You are welcome to share a link to the Author's download page;
+   b. modify the App, or present it as Your own work; or
+   c. decompile, disassemble or reverse engineer the App, except where the
+      law gives You a right to do so that a license cannot remove.
+
+3. Viewing the Source
+
+   You may read the Source in a web browser on the site where the Author
+   publishes it, and link to it. This includes the temporary copies a browser
+   makes in order to show a page.
+
+   Without the Author's prior written permission, You may not:
+
+   a. download, clone or otherwise keep a copy of the Source;
+   b. copy, modify, translate, compile, publish or distribute the Source;
+   c. use the Source in another product, project or service;
+   d. use the Source to reproduce the App or its features, or to make a work
+      derived from them; or
+   e. use the Source to train, tune or test a machine learning model, or
+      include it in a dataset.
+
+4. Rights that this license does not limit
+
+   If the Source is published on GitHub, GitHub's Terms of Service give its
+   users certain rights, such as viewing a public repository and forking it
+   within GitHub. This license does not take those rights away, and it gives
+   no rights beyond them other than those stated here.
+
+   Nothing in this license limits fair use, fair dealing or any other right
+   that the law gives You and that a license cannot remove.
+
+5. Asking for permission
+
+   To ask for permission, contact the Author through the GitHub page where
+   the Source is published. Permission counts only if the Author gives it in
+   writing, and only for the use it describes. No reply means no permission.
+
+6. Ownership
+
+   The App and the Source are licensed, not sold. The Author keeps all rights
+   not expressly given here. This license gives no right to use the Netmettle
+   name or icon, except to refer to the App truthfully.
+
+7. Ending
+
+   If You break these terms, Your permission under this license ends at once,
+   and You must stop using the App and delete Your copies of the App and the
+   Source. Sections 4, 6, 7, 8 and 9 continue to apply.
+
+8. No warranty
+
+   THE APP AND THE SOURCE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. The App is a demonstration.
+   It must not be used to control a real vehicle, robot or other equipment.
+
+9. Limit of liability
+
+   TO THE FULLEST EXTENT THE LAW ALLOWS, THE AUTHOR IS NOT LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE APP, THE SOURCE OR THIS
+   LICENSE, WHETHER IN CONTRACT, TORT OR OTHERWISE.
+
+10. General
+
+   If part of this license cannot be enforced, the rest still applies. The
+   Author may publish later versions of the App or the Source under different
+   terms. Those terms do not change the ones for copies You already have.
