@@ -4,7 +4,9 @@
 
 A native macOS app in which four small neural networks each drive a car across a live 3D town, from A to B, choosing their own route around traffic, closures and hazards that you add as they go. It then tests them on road situations and language too. Set how much storage and memory the "device" has, and see which network wins under each condition.
 
-Everything runs on local Mac machine. There are no downloaded models, datasets or third-party packages: the networks start from random weights and train in the app, in about a minute for all four tasks on the default device.
+> **All four models are custom-made from scratch.** The GRU, LSTM, CNN and transformer were written in Swift for this app and train inside it, starting from random weights. Netmettle uses no existing or third-party models, no pretrained weights and no machine learning framework. [See what was built](#custom-made-models).
+
+Everything runs on your Mac, with no downloaded datasets or third-party packages. Training all four tasks takes about a minute on the default device.
 
 <a href="docs/road-tests.mp4"><img src="docs/road-tests.gif" width="100%" alt="Demo: four cars, each driven by a different neural network, take eight road tests: parked car, person crossing, turn left, turn right, road closed, red light, yellow light and green light. It ends on the results table."></a>
 
@@ -20,13 +22,25 @@ Everything runs on local Mac machine. There are no downloaded models, datasets o
 
 Small devices such as robots, sensors and toys often have only a few kilobytes to hold a neural network. Which kind of network makes the best use of that space?
 
-Netmettle lets you find out by watching. It gives four well-known designs the same tight limits, the same lessons and the same tests, then puts each one in charge of a car:
+Netmettle lets you find out by watching. It gives its own custom-made versions of four kinds of network the same tight limits, the same lessons and the same tests, then puts each one in charge of a car:
 
 - **GRU** and **LSTM**, two recurrent networks, which read one moment at a time and carry a memory forward
 - **CNN**, a convolutional network, which looks for patterns across a short stretch of recent readings
 - **Transformer**, which uses attention to weigh recent readings against each other
 
 All four learn by backpropagation. Each is made as large as the device allows, so a design that needs more room has to be smaller.
+
+### Custom-made models
+
+| Part | How it was made |
+|---|---|
+| The four models | Every layer, gate and attention step is written in this project's own code |
+| Learning | Its own backpropagation and Adam optimiser, with no PyTorch, TensorFlow, Core ML or similar |
+| Weights | Random at the start of every training run, then learned on your Mac. None are downloaded or supplied with the app |
+| Training material | Made by the app's own driving simulator, town, road tests and command language |
+| Shrinking to fit a device | Its own rounding to 8 or 4 bits, and its own count of storage and memory |
+
+GRU, LSTM, CNN and transformer are the names of published designs, which anyone can build. What is custom here is everything made from them: the code, the sizes, the training and the learned weights. The one outside helper is Apple's Accelerate library, part of macOS, which does basic arithmetic such as multiplying matrices.
 
 ### What it demonstrates
 
@@ -353,7 +367,7 @@ It opens its own window, takes a few minutes and quits when done. In pictures of
 
 ## The four networks
 
-All four are written from scratch in Swift, in `Sources/NeuroCore/Models.swift`. The automatic differentiation that performs backpropagation is in `Tensor.swift`, and training is in `Training.swift`. No existing models are used. Apple's Accelerate library does the matrix multiplication.
+**All four are custom-made: written from scratch in Swift for this app, with no existing or third-party models and no pretrained weights.** They are in `Sources/NeuroCore/Models.swift`. The automatic differentiation that performs backpropagation is in `Tensor.swift`, and training is in `Training.swift`. Apple's Accelerate library does the matrix multiplication.
 
 | | GRU | LSTM | CNN | Transformer |
 |---|---|---|---|---|
@@ -559,7 +573,7 @@ Some differences remain, because they are part of what each network is:
 
 ## Technologies used
 
-Netmettle is written entirely in Swift and uses only what Apple supplies with macOS and its developer tools. There are no third-party packages, machine learning frameworks, game engines, downloaded models or online services.
+Netmettle is written entirely in Swift and uses only what Apple supplies with macOS and its developer tools. There are no third-party packages, machine learning frameworks, game engines, existing models, pretrained weights or online services.
 
 ### Language and tools
 
