@@ -44,10 +44,6 @@ All four learn by backpropagation. Each is made as large as the device allows, s
 
 There is no fixed winner. On the default device the four are usually close, and the leader can change with the condition, the device size and even the training run. The differences are clearest with sudden hazards and on the smallest devices, where some designs do not fit at all. [How it is kept fair](#how-it-is-kept-fair) explains how the comparison is set up and where to be cautious.
 
-### What it is not
-
-Netmettle is a demonstration and a place to experiment, not self-driving software. The town, the physics and the sensors are simplified, and the networks are tiny. The results describe these small networks on these tasks, not GRUs, LSTMs, CNNs or transformers in general.
-
 New here? [Install](#install) the app, let it train, then try [Trips from A to B](#trips-from-a-to-b).
 
 ## Install
@@ -95,35 +91,6 @@ While working on the code, this quicker version skips the disk image and builds 
 ```bash
 ./scripts/build-app.sh --app-only
 ```
-
-### Film the demo again
-
-This makes the two files in `docs`: `road-tests.mp4`, and `road-tests.gif`, the copy that plays by itself at the top of this page.
-
-```bash
-./scripts/make-demo.sh
-```
-
-It takes about four minutes and needs macOS 15 or later. The app opens in front of your other windows, trains, runs each road test once and closes. Only its own window is recorded. The first time, macOS may ask you to allow **Screen Recording** for Terminal.
-
-### Share the disk image
-
-Send people `dist/Netmettle.dmg`, or upload it where they can download it. Its version number is set by `version` in `scripts/build-app.sh`.
-
-As built, downloaders see the warning described in [Install](#install). To remove it, you need a paid Apple Developer account:
-
-1. Install a **Developer ID Application** certificate from that account.
-2. Save your Apple sign-in once. It asks for your details and keeps them in your keychain:
-
-   ```bash
-   DEVELOPER_DIR=/Library/Developer/CommandLineTools xcrun notarytool store-credentials netmettle
-   ```
-
-3. Build with your certificate's name. The script then signs the app, sends the disk image to Apple to be checked, and attaches the approval:
-
-   ```bash
-   SIGN_ID="Developer ID Application: Your Name (TEAMID)" NOTARY_PROFILE=netmettle ./scripts/build-app.sh
-   ```
 
 ## Run
 
