@@ -1,6 +1,6 @@
 # Netmettle
 
-**Neural network training, testing and simulation.** Strength of each neural network model under pressure.
+**Neural network training, testing and simulation.** Strength of each neural network architecture under pressure.
 
 A native macOS app in which four small neural networks each drive a car across a live 3D town, from A to B, choosing their own route around traffic, closures and hazards that you add as they go. It then tests them on road situations and language too. Set how much storage and memory the "device" has, and see which network wins under each condition.
 
